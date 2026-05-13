@@ -1,0 +1,125 @@
+{
+  "id": 1,
+  "inputName": "tipoarticulo",
+  "answer": "-1",
+  "options": [
+    {
+      "id": "gasto",
+      "text": "GASTO",
+      "cia": [
+        "TCN",
+        "DTM",
+        "CNT"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "servicio",
+      "text": "SERVICIO",
+      "cia": [
+        "TCN",
+        "DTM",
+        "CNT"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "inventariable",
+      "text": "INVENTARIABLE",
+      "cia": [
+        "TCN",
+        "DTM"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "mercaderias",
+      "text": "MERCADERIAS",
+      "cia": [
+        "TCN",
+        "DTM"
+      ],
+      "sort": [
+        "generales",
+        "compras",
+        "calidad",
+        "almacen_y_despacho",
+        "contabilidad"
+      ]
+    },
+    {
+      "id": "productoterminado",
+      "text": "PRODUCTO TERMINADO",
+      "cia": [
+        "TCN"
+      ],
+      "sort": [
+        "generales",
+        "compras",
+        "calidad",
+        "almacen_y_despacho",
+        "contabilidad"
+      ]
+    },
+    {
+      "id": "productoproceso",
+      "text": "PROD. EN PROCESO",
+      "cia": [
+        "TCN"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "trabajocurso",
+      "text": "TRABAJO EN CURSO",
+      "cia": [
+        "TCN"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "matrices",
+      "text": "MATRICES",
+      "cia": [
+        "TCN"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    },
+    {
+      "id": "espejo",
+      "text": "ESPEJO",
+      "cia": [
+        "TCN"
+      ],
+      "sort": [
+        "generales",
+        "contabilidad",
+        "compras"
+      ]
+    }
+  ]
+}
